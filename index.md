@@ -100,6 +100,7 @@ Customarily, when designing a system, as a rule of thumb we have to design for f
 By default, data in a container is temporary and is stored in the writable layer. To ensure that our data persists we use *Named Volumes*. These provide storage managed by Docker, allowing data to survive even when containers are removed or recreated.
 
 This detail is simply added in our compose.yaml file.
+![vol](volume.png)
 
 `nano docker-compose.yaml`
 
